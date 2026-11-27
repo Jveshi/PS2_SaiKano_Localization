@@ -1,0 +1,1 @@
+python ResourceToolV2.py unpack --source S:\SaiKano\拆包工作\DATA0_extracted --out S:\SaiKano\拆包工作\DATA0_preview

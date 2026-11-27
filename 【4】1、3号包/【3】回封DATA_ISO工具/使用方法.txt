@@ -1,0 +1,49 @@
+一、脚本的实际工作流程
+指定输入 ISO
+    │
+    ├── 定位 ISO 内 DATA1.DAT
+    ├── 定位 ISO 内 DATA3.DAT
+    │
+    ▼
+指定解压目录
+    │
+    ├── DATA1.DAT 与 ISO 内数据做 SHA256 比对
+    └── DATA3.DAT 与 ISO 内数据做 SHA256 比对
+    │
+    ▼
+解析 DATA1 / DATA3 索引
+    │
+    ├── 匹配 DATA1_preview\reencode
+    ├── 匹配 DATA3_preview\reencode
+    ├── 检查 PSS 大小
+    └── 原位替换资源
+    │
+    ▼
+生成新的 DATA1.DAT / DATA3.DAT
+    │
+    ▼
+复制输入 ISO
+    │
+    ├── 原位写入 DATA1.DAT
+    ├── 原位写入 DATA3.DAT
+    └── 回读 SHA256 校验
+    │
+    ▼
+输出新 ISO + JSON 报告
+
+
+二、第一次运行命令
+把脚本放到你的脚本工作目录：
+
+S:\SaiKano\拆包工作\！脚本结果\chatGPT的工作\指令集\PSS视频编码批量回封测试
+
+然后在命令行执行：
+python DATA1_DATA3_DATA_ISO封装工具_V1.py --iso "S:\SaiKano\拆包工作\原始镜像\Saishuu Heiki Kanojo.iso" --data-root "S:\SaiKano\拆包工作\原始镜像\Saishuu Heiki Kanojo" --data1-reencode "S:\SaiKano\拆包工作\DATA1_preview\reencode" --data3-reencode "S:\SaiKano\拆包工作\DATA3_preview\reencode" --output-dir "S:\SaiKano\拆包工作\测试镜像_V3" --output-iso "S:\SaiKano\拆包工作\测试镜像_V3\Saishuu Heiki Kanojo_DATA1_DATA3测试_V1.iso"
+
+
+三、几个重要规则
+1. 替换文件必须与原始 PSS 严格等长。 当前版本不改变索引，也不调整资源槽大小。
+2. 回封目录中没有对应 PSS 的资源保持原样。
+3. 如果某个 PSS 与索引不匹配，或大小不一致，脚本会停止，不会强行写入。
+4. 输入 ISO、解压目录中的 DAT 都不会被修改。
+5. 输出文件已存在时停止，不覆盖。

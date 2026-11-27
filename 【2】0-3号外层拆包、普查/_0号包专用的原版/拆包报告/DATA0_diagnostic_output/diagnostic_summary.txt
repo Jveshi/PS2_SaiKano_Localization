@@ -1,0 +1,96 @@
+DATA0.DAT read-only diagnostic report
+========================================================================
+File size: 1,476,743,168 bytes (0x58055000)
+Parsed entries: 1707
+Index terminator: 0xD560
+Index parser issues: 0
+
+Offset statistics
+  min offset: 0x1B
+  max offset: 0xAE916
+  monotonic nondecreasing: True
+  delta min/max: 2 / 6572
+  delta <= 1024: 1685
+  delta <= 2048: 1693
+  repeated declared sizes (top 20): [(1148928, 854), (645696, 133), (1722368, 82), (75968, 50), (48488, 48), (2304, 29), (37504, 28), (50624, 26), (2624, 25), (24080, 25), (300416, 10), (399200, 10), (1149056, 10), (7168, 9), (17408, 9), (359616, 8), (182016, 8), (478000, 8), (241600, 8), (26688, 8)]
+
+Name/path checks
+  invalid/empty sanitized names: 0
+  sanitized path collision groups: 2
+  COLLISION 'gauge_cur.bin': #706 'GAUGE_CUR.BIN', #775 'GAUGE_CUR.BIN'
+  COLLISION 'para00.bin': #1660 'PARA00.BIN', #1661 'PARA00.BIN'
+
+Candidate base range checks (declared size is only a hypothesis)
+  base=0x0: in-range=1707, out-of-range=0
+  base=0xD569: in-range=1707, out-of-range=0
+
+FRAME.M2V entries
+  index=#1706 record=0xD540 offset=0xAE916 declared=1,875,474 (0x1C9E12) delta=None
+
+MPEG sequence-header scan
+  sequence headers found: 1
+  sequence end markers found: 1
+  FRAME.M2V candidate pairs: 1
+  video=0x5748B000 base=0x573DC6EA end=0x57654E0E end_near_tail=True header=00 00 01 b3 28 01 c0 15 0c 35 23 00 00 00 01 b5 14 8a 00 01 00 00 00 00 01 b5 25 05 05 04 0a 02
+
+Sample entries (first 30 and last 30)
+  #   0 'SAI_FONT8.BIN' rec=0x0 off=0x1B declared=2,843,744 delta=1389
+  #   1 'CHAR00.BIN' rec=0x20 off=0x588 declared=328,448 delta=161
+  #   2 'CHAR00_E1.BIN' rec=0x40 off=0x629 declared=16,128 delta=8
+  #   3 'CHAR00_E2.BIN' rec=0x60 off=0x631 declared=16,128 delta=8
+  #   4 'CHAR01.BIN' rec=0x80 off=0x639 declared=374,784 delta=183
+  #   5 'CHAR02.BIN' rec=0xA0 off=0x6F0 declared=428,544 delta=210
+  #   6 'WIND00.BIN' rec=0xC0 off=0x7C2 declared=375,296 delta=184
+  #   7 'WIND01.BIN' rec=0xE0 off=0x87A declared=375,296 delta=184
+  #   8 'BG\\BG1_1.BIN' rec=0x100 off=0x932 declared=1,148,928 delta=561
+  #   9 'BG\\BG1_2.BIN' rec=0x120 off=0xB63 declared=1,148,928 delta=561
+  #  10 'BG\\BG1_3.BIN' rec=0x140 off=0xD94 declared=1,148,928 delta=561
+  #  11 'BG\\BG1_4.BIN' rec=0x160 off=0xFC5 declared=1,148,928 delta=561
+  #  12 'BG\\BG2_1.BIN' rec=0x180 off=0x11F6 declared=1,148,928 delta=561
+  #  13 'BG\\BG2_2.BIN' rec=0x1A0 off=0x1427 declared=1,148,928 delta=561
+  #  14 'BG\\BG2_3.BIN' rec=0x1C0 off=0x1658 declared=1,148,928 delta=561
+  #  15 'BG\\BG2_4.BIN' rec=0x1E0 off=0x1889 declared=1,148,928 delta=561
+  #  16 'BG\\BG2_5.BIN' rec=0x200 off=0x1ABA declared=1,148,928 delta=561
+  #  17 'BG\\BG2_6.BIN' rec=0x220 off=0x1CEB declared=1,148,928 delta=561
+  #  18 'BG\\BG2_7.BIN' rec=0x240 off=0x1F1C declared=1,148,928 delta=561
+  #  19 'BG\\BG2_8.BIN' rec=0x260 off=0x214D declared=1,148,928 delta=561
+  #  20 'BG\\BG3_1.BIN' rec=0x280 off=0x237E declared=1,148,928 delta=561
+  #  21 'BG\\BG4_1.BIN' rec=0x2A0 off=0x25AF declared=1,148,928 delta=561
+  #  22 'BG\\BG5_1.BIN' rec=0x2C0 off=0x27E0 declared=1,148,928 delta=561
+  #  23 'BG\\BG6_1.BIN' rec=0x2E0 off=0x2A11 declared=1,148,928 delta=561
+  #  24 'BG\\BG7_1.BIN' rec=0x300 off=0x2C42 declared=1,148,928 delta=561
+  #  25 'BG\\BG7_2.BIN' rec=0x320 off=0x2E73 declared=1,148,928 delta=561
+  #  26 'BG\\BG7_3.BIN' rec=0x340 off=0x30A4 declared=1,148,928 delta=561
+  #  27 'BG\\BG7_4.BIN' rec=0x360 off=0x32D5 declared=1,148,928 delta=561
+  #  28 'BG\\BG8_1.BIN' rec=0x380 off=0x3506 declared=1,148,928 delta=561
+  #  29 'BG\\BG8_2.BIN' rec=0x3A0 off=0x3737 declared=1,148,928 delta=561
+  #1677 'MINI02\\M2_ROU11.A' rec=0xD1A0 off=0xA085A declared=1,323,840 delta=647
+  #1678 'MINI02\\M2_ROU12.A' rec=0xD1C0 off=0xA0AE1 declared=1,214,848 delta=594
+  #1679 'MINI02\\M2_KYOU.A' rec=0xD1E0 off=0xA0D33 declared=1,149,056 delta=562
+  #1680 'MINI02\\M2_RIKA.A' rec=0xD200 off=0xA0F65 declared=1,149,056 delta=562
+  #1681 'MINI02\\M2_ONGAKU.A' rec=0xD220 off=0xA1197 declared=1,149,056 delta=562
+  #1682 'MINI02\\M2_TOILET1.A' rec=0xD240 off=0xA13C9 declared=1,149,056 delta=562
+  #1683 'MINI02\\M2_TOILET2.A' rec=0xD260 off=0xA15FB declared=1,149,056 delta=562
+  #1684 'MINI02\\M2_ITEMBOX.A' rec=0xD280 off=0xA182D declared=1,088,064 delta=532
+  #1685 'MINI02\\M2_LOAD.A' rec=0xD2A0 off=0xA1A41 declared=644,800 delta=315
+  #1686 'MINI03_1.A' rec=0xD2C0 off=0xA1B7C declared=12,007,232 delta=5863
+  #1687 'MINI03_2.A' rec=0xD2E0 off=0xA3263 declared=2,907,392 delta=1420
+  #1688 'MINI03_LOAD.A' rec=0xD300 off=0xA37EF declared=644,800 delta=315
+  #1689 'SCOM.A' rec=0xD320 off=0xA392A declared=1,093,568 delta=534
+  #1690 'SCOM_MESS.A' rec=0xD340 off=0xA3B40 declared=833,344 delta=407
+  #1691 'SCOM01.A' rec=0xD360 off=0xA3CD7 declared=3,077,824 delta=1503
+  #1692 'SCOM02.A' rec=0xD380 off=0xA42B6 declared=3,860,224 delta=1885
+  #1693 'SCOM03.A' rec=0xD3A0 off=0xA4A13 declared=7,494,144 delta=3660
+  #1694 'SCOM04.A' rec=0xD3C0 off=0xA585F declared=7,494,144 delta=3660
+  #1695 'SCOM05.A' rec=0xD3E0 off=0xA66AB declared=7,494,144 delta=3660
+  #1696 'SCOM06.A' rec=0xD400 off=0xA74F7 declared=7,241,984 delta=3537
+  #1697 'SCOM07.A' rec=0xD420 off=0xA82C8 declared=7,746,304 delta=3783
+  #1698 'SCOM08.A' rec=0xD440 off=0xA918F declared=7,241,984 delta=3537
+  #1699 'SCOM09.A' rec=0xD460 off=0xA9F60 declared=7,494,144 delta=3660
+  #1700 'SCOM10.A' rec=0xD480 off=0xAADAC declared=5,929,344 delta=2896
+  #1701 'SCOM11.A' rec=0xD4A0 off=0xAB8FC declared=6,711,744 delta=3278
+  #1702 'SCOM12.A' rec=0xD4C0 off=0xAC5CA declared=3,355,904 delta=1639
+  #1703 'SCOM13.A' rec=0xD4E0 off=0xACC31 declared=3,355,904 delta=1639
+  #1704 'STAFF\\STAFF01.A' rec=0xD500 off=0xAD298 declared=8,816,384 delta=4305
+  #1705 'STAFF\\STAFF02.A' rec=0xD520 off=0xAE369 declared=2,974,272 delta=1453
+  #1706 'FRAME.M2V' rec=0xD540 off=0xAE916 declared=1,875,474 delta=None

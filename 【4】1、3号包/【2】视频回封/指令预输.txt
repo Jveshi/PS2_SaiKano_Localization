@@ -1,0 +1,28 @@
+py DATA1_DATA3_PSS批量回封工具_V1_1.py --mode DATA1
+py DATA1_DATA3_PSS批量回封工具_V1_1.py --mode DATA3
+py DATA1_DATA3_PSS批量回封工具_V1_1.py --mode BOTH
+
+
+py DATA1_DATA3_PSS批量回封工具_V1_1.py --mode DATA1 --allow-fps-conversion
+py DATA1_DATA3_PSS批量回封工具_V1_1.py --mode DATA3 --allow-fps-conversion
+py DATA1_DATA3_PSS批量回封工具_V1_1.py --mode BOTH --allow-fps-conversion
+【允许帧率转换至29帧】
+
+py DATA1_DATA3_PSS批量回封工具_V1_1.py --mode BOTH --allow-fps-conversion --audio-mode embedded
+py DATA1_DATA3_PSS批量回封工具_V1_1.py --mode BOTH --allow-fps-conversion --audio-mode external
+【原始音频（默认不用填）、音轨音频、外部音频】
+
+单独复测
+py DATA1_DATA3_PSS批量回封工具_V1_1.py --mode CUSTOM --work-dir "S:\SaiKano\拆包工作\C12_8_单独复测" --original-root "S:\SaiKano\拆包工作\DATA1_extracted" --audio-mode external --allow-fps-conversion
+py DATA1_DATA3_PSS批量回封工具_V1_1.py --mode CUSTOM --work-dir "S:\SaiKano\拆包工作\C12_8_单独复测" --original-root "S:\SaiKano\拆包工作\DATA1_extracted" --audio-mode embedded --allow-fps-conversion
+
+py DATA1_DATA3_PSS批量回封工具_V1_1.py --mode CUSTOM --work-dir "S:\SaiKano\拆包工作\C1_1_音频卡顿对照_099" --original-root "S:\SaiKano\拆包工作\DATA1_extracted" --audio-mode external --allow-fps-conversion --headroom 0.99
+
+
+更简便的单独测试，不用建路径【但指令很长】
+结果在【S:\SaiKano\拆包工作\DATA1_preview\reencode_test\MOVIE】
+py PSS联合回封工具_自适应码率测试版.py --original "S:\SaiKano\拆包工作\DATA1_extracted\MOVIE\C10_7.PSS" --video "S:\SaiKano\拆包工作\DATA1_preview\_edit\MOVIE\C10_7.mp4" --audio-mode keep --output "S:\SaiKano\拆包工作\DATA1_preview\reencode_test\MOVIE\C10_7.PSS" --width 640 --height 448 --fps 30000/1001 --headroom 0.92 --max-encode-attempts 8 --min-bitrate-kbps 250 --ffmpeg "S:\SaiKano\拆包工作\！脚本结果\chatGPT的工作\指令集\ffmpeg-n9.0-latest-win64-gpl-9.0\bin\ffmpeg.exe" --ffprobe "S:\SaiKano\拆包工作\！脚本结果\chatGPT的工作\指令集\ffmpeg-n9.0-latest-win64-gpl-9.0\bin\ffprobe.exe"
+
+py PSS联合回封工具_自适应码率测试版.py --original "S:\SaiKano\拆包工作\DATA1_extracted\MOVIE\C10_7.PSS" --video "S:\SaiKano\拆包工作\DATA1_preview\_edit\MOVIE\C10_7.mp4" --audio-mode keep 
+--output "S:\SaiKano\拆包工作\DATA1_preview\reencode_test\MOVIE\C10_7.PSS" --width 640 --height 448 --fps 30000/1001 --headroom 0.92 --max-encode-attempts 8 --min-bitrate-kbps 250 
+--ffmpeg "S:\SaiKano\拆包工作\！脚本结果\chatGPT的工作\指令集\ffmpeg-n9.0-latest-win64-gpl-9.0\bin\ffmpeg.exe" --ffprobe "S:\SaiKano\拆包工作\！脚本结果\chatGPT的工作\指令集\ffmpeg-n9.0-latest-win64-gpl-9.0\bin\ffprobe.exe"

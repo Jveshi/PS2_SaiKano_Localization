@@ -1,0 +1,14 @@
+这次测试要验证什么
+1. 视频编码恢复到旧版固定 5 Mbps。
+2. 时间戳偏移恢复为旧版的 43437。
+3. 视频仍然通过 4078-byte 复用，且不进行 PES 二次切分。
+4. 将 C1_1.mp3 替换为游戏音轨，按原始 PSS 音频长度上限裁切。
+5. 最终 PSS 的音频替换不改变视频 PES。
+
+py "PSS联合回封工具_自适应码率测试版.py" --original "S:\SaiKano\拆包工作\DATA1_extracted\MOVIE\C1_1.PSS" --video "S:\SaiKano\拆包工作\DATA1_preview\_edit\MOVIE\C1_1.mp4" --audio-mode external --audio "S:\SaiKano\拆包工作\DATA1_preview\audio\MOVIE\C1_1.mp3" --output "S:\SaiKano\拆包工作\DATA1_preview\reencode_test\MOVIE\C1_1_歌曲测试_V3恢复参数.PSS" --width 640 --height 448 --fps 30000/1001 --bitrate 5M --fixed-bitrate --timestamp-shift 43437 --ffmpeg "S:\SaiKano\拆包工作\！脚本结果\chatGPT的工作\指令集\ffmpeg-n9.0-latest-win64-gpl-9.0\bin\ffmpeg.exe" --ffprobe "S:\SaiKano\拆包工作\！脚本结果\chatGPT的工作\指令集\ffmpeg-n9.0-latest-win64-gpl-9.0\bin\ffprobe.exe"
+
+
+
+只恢复时间戳，保留自适应码率
+这次仍然使用 C1_1 和同一首歌曲，但不指定固定码率，也不加 --fixed-bitrate。让 V3 自己根据 PSS 容量估算码率，同时固定已经验证有效的时间戳偏移 43437。
+py "PSS联合回封工具_自适应码率测试版.py" --original "S:\SaiKano\拆包工作\DATA1_extracted\MOVIE\C1_1.PSS" --video "S:\SaiKano\拆包工作\DATA1_preview\_edit\MOVIE\C1_1.mp4" --audio-mode external --audio "S:\SaiKano\拆包工作\DATA1_preview\audio\MOVIE\C1_1.mp3" --output "S:\SaiKano\拆包工作\DATA1_preview\reencode_test\MOVIE\C1_1_自适应码率固定时间戳.PSS" --width 640 --height 448 --fps 30000/1001 --timestamp-shift 43437 --ffmpeg "S:\SaiKano\拆包工作\！脚本结果\chatGPT的工作\指令集\ffmpeg-n9.0-latest-win64-gpl-9.0\bin\ffmpeg.exe" --ffprobe "S:\SaiKano\拆包工作\！脚本结果\chatGPT的工作\指令集\ffmpeg-n9.0-latest-win64-gpl-9.0\bin\ffprobe.exe"

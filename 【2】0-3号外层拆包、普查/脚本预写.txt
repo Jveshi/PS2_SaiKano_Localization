@@ -1,0 +1,14 @@
+//外层普查
+py Diagnose_DATA0to3.py
+
+//外层拆包
+py Extract_DAT_Outer.py --packages DATA0 --input-root "S:\SaiKano\拆包工作\原始镜像\Saishuu Heiki Kanojo" --output-root "S:\SaiKano\拆包工作"
+
+py Extract_DAT_Outer.py --packages DATA1 --input-root "S:\SaiKano\拆包工作\原始镜像\Saishuu Heiki Kanojo" --output-root "S:\SaiKano\拆包工作"
+
+py Extract_DAT_Outer.py --packages DATA2 --input-root "S:\SaiKano\拆包工作\原始镜像\Saishuu Heiki Kanojo" --output-root "S:\SaiKano\拆包工作"
+
+py Extract_DAT_Outer.py --packages DATA3 --input-root "S:\SaiKano\拆包工作\原始镜像\Saishuu Heiki Kanojo" --output-root "S:\SaiKano\拆包工作"
+
+//内层普查
+py InventoryDATA0to3.py --roots "S:\SaiKano\拆包工作\DATA0_extracted" "S:\SaiKano\拆包工作\DATA1_extracted" "S:\SaiKano\拆包工作\DATA2_extracted" "S:\SaiKano\拆包工作\DATA3_extracted" --out "S:\SaiKano\拆包工作\！脚本结果\chatGPT的工作\指令集\_preview\DATA0-DATA3资源清点.csv"

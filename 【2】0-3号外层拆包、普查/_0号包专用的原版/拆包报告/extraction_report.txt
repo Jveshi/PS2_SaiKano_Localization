@@ -1,0 +1,10 @@
+DATA0.DAT extraction report
+========================================================================
+Input: S:\SaiKano\拆包工作\DATA0.DAT
+Input size: 1476743168 bytes (0x58055000)
+Parsed entries: 1707
+Offset unit: 2048 bytes
+
+Successfully extracted: 1707/1707
+Total bytes written: 1465343494
+Manifest: extraction_manifest.csv
